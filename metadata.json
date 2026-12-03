@@ -1,0 +1,6 @@
+{
+  "name": "A Flower in Motion",
+  "description": "An interactive 3D botanical art experience featuring procedural blooming flowers, vivid magenta petals with delicate fuzzy edges, golden stamens, and organic environmental motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
